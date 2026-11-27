@@ -39,7 +39,7 @@ ORCA is an ocean intelligence platform that turns raw marine data (forecasts, bu
    └────────┘ └────────┘ └────────┘
 ```
 
-The **coordinator** routes each request to the relevant specialist **agents**, collects their outputs, and returns a combined, explainable result through the **backend** API to the **frontend.**
+The **coordinator** routes each request to the relevant specialist **agents**, collects their outputs, and returns a combined, explainable result through the **backend** API to the **frontend**.
 
 ---
 
