@@ -75,7 +75,7 @@ orca/
 - Node.js 18+
 - Docker & Docker Compose (optional)
 
-### 1. Clone
+### 1. Clone**
 
 ```bash
 git clone https://github.com/Kishore2005-Tech/orca.git
