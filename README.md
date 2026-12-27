@@ -89,7 +89,7 @@ cp .env.example .env
 # then fill in the required values
 ```
 
-### 3. Run with Docker
+### 3. Run with Docker**
 
 ```bash
 docker compose up --build
