@@ -82,7 +82,7 @@ git clone https://github.com/Kishore2005-Tech/orca.git
 cd orca
 ```
 
-### 2. Configure environment
+### 2. Configure environment**
 
 ```bash
 cp .env.example .env
