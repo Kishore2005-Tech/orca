@@ -47,7 +47,7 @@ The **coordinator** routes each request to the relevant specialist **agents**, c
 
 ```
 orca/
-├── .agent/  **          # Agent configuration
+├── .agent/            # Agent configuration
 ├── .github/workflows/ # CI pipelines
 ├── agents/            # Specialist agents (scoring & prediction modules)
 ├── backend/           # API server
